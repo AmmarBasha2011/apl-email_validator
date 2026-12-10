@@ -1,0 +1,20 @@
+{
+  "name": "email_validator",
+  "package": "email-validator",
+  "version": "1.0.0",
+  "title": "مكتبة email_validator للغة APL",
+  "description": "مكتبة email_validator للغة APL. كلمات عربية للغة APL تلف حزمة email_validator.",
+  "entry": "email_validator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "email-validator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "email_validator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-email_validator"
+}
