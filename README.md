@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة email_validator للغة APL
 
 مكتبة email_validator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `email_validator`.
